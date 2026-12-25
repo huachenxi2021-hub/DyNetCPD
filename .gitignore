@@ -1,0 +1,30 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.DS_Store
+# Local data, subject information, intermediate output
+data/*
+!data/README.md
+outputs/*
+!outputs/README.md
+*.nii
+*.nii.gz
+*.tsv
+*.csv
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.xlsx
+*.xls
+*.mat
+*.log
+*.pdf
+*.zip
+.env
+.env.*

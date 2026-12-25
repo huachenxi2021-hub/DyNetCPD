@@ -1,0 +1,13 @@
+# Inferred from imports in the supplied run_net source; not a validated lockfile.
+numpy
+scipy
+pandas
+networkx
+ruptures
+scikit-learn
+matplotlib
+seaborn
+nibabel
+nilearn
+openneuro-py
+openpyxl
